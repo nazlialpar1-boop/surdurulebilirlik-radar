@@ -1,6 +1,124 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "updates": [
+    {
+      "id": "2026-12-02-001",
+      "date": "2026-12-02",
+      "category": "Karbon & İklim",
+      "categoryIcon": "🌍",
+      "title": "Türkiye İklim Regülasyon Takvimi 2026-2027",
+      "summary": "SKDM'nin kesin dönemi 1 Ocak 2026'da başladı ve çimento, demir-çelik, alüminyum, gübre, elektrik ve hidrojen sektörlerini kapsamaktadır. Yılda 50 tonu aşan ithalatın raporlanması zorunlu hale gelmiştir.",
+      "source": "Alkazar",
+      "sourceUrl": "https://alkazar.com.tr/iklim-regulasyon-takvimi",
+      "tags": [
+        "SKDM",
+        "karbon",
+        "regülasyon",
+        "2026"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-02-002",
+      "date": "2026-12-02",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Türkiye'de Sürdürülebilirlik Raporlaması ve 2026 Hedefleri",
+      "summary": "Türkiye'de sürdürülebilirlik raporlaması ve yakın gelecekte yürürlüğe girmesi beklenen iklim yasası, şirketleri operasyonel, finansal ve stratejik anlamda hazırlanmaya zorlayacaktır.",
+      "source": "Sanayi Gazetesi",
+      "sourceUrl": "https://sanayigazetesi.com.tr/turkiyede-surdurulebilirlik-raporlamasi-ve-2026-hedefleri-firmalar-nasil-hazirlanmali",
+      "tags": [
+        "raporlama",
+        "2026",
+        "TSRS",
+        "iklim yasası"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-02-003",
+      "date": "2026-12-02",
+      "category": "Karbon & İklim",
+      "categoryIcon": "🌍",
+      "title": "2026-2030 Yeşil Mutabakat Eylem Planı Yayımlandı",
+      "summary": "Türkiye'nin yeşil dönüşümünde yeni dönem açan eylem planı, işletmelerin çevresel performanslarını geliştirmelerini, karbon ayak izlerini yönetmelerini ve uluslararası sürdürülebilirlik beklentilerine uyum sağlamalarını hedeflemektedir.",
+      "source": "Çevre Mühendisleri Odası",
+      "sourceUrl": "https://www.cevremuhendisligi.org/index.php/cevre-aktuel/haberler/4032-2026-2030-yesil-mutabakat-eylem-plani-cevre-muhendisleri",
+      "tags": [
+        "yeşil mutabakat",
+        "eylem planı",
+        "2026-2030"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-02-004",
+      "date": "2026-12-02",
+      "category": "Ambalaj & Atık",
+      "categoryIcon": "♻️",
+      "title": "Biotransformation Technologies: Geri Dönüşüm ve Biyo-Geri Dönüşüm Teknolojileri",
+      "summary": "Türkiye'nin sürdürülebilirlik gündeminde kritik rol oynayan geri dönüşüm ve biyo-geri dönüşüm teknolojileri, üst düzey katılımcılarla derinlemesine incelenmektedir.",
+      "source": "YouTube",
+      "sourceUrl": "https://www.youtube.com/watch?v=01zS_tWLMso",
+      "tags": [
+        "geri dönüşüm",
+        "biyo-geri dönüşüm",
+        "teknoloji",
+        "atık"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-02-005",
+      "date": "2026-12-02",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "TSRS Rehberi: Türkiye Sürdürülebilirlik Raporlama Standartları 2026",
+      "summary": "CDP iklim şeffaflığı platformu, 540+ finansal kurum ve 110 trilyon dolardan fazla varlık yönetirken kullanılan TSRS standartları hakkında rehberlik sağlamaktadır.",
+      "source": "EUROPECARBON",
+      "sourceUrl": "https://www.europecarbon.com/surdurulebilirlik-raporlama-turkiye-2026",
+      "tags": [
+        "TSRS",
+        "CDP",
+        "raporlama",
+        "finansal kurum"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-02-006",
+      "date": "2026-12-02",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "KGK: 2026 Raporlama Dönemine İlişkin TSRS Muafiyetleri",
+      "summary": "KGK, 2026 raporlama döneminde iklimle ilgili olmayan risk ve fırsatların açıklanması konusunda işletmeler için muafiyet kapsamını belirlemiştir.",
+      "source": "Prozon",
+      "sourceUrl": "https://prozon.net/sirkuler/kgk-2026-raporlama-donemine-iliskin-turkiye-surdurulebilirlik-raporlama-standartlari-tsrs-gecis-muafiyetlerinin-kapsamini-belirledi",
+      "tags": [
+        "KGK",
+        "TSRS",
+        "muafiyet",
+        "2026"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-02-007",
+      "date": "2026-12-02",
+      "category": "Karbon & İklim",
+      "categoryIcon": "🌍",
+      "title": "Türkiye İklim Kanunu: Şirketler İçin Zorunluluklar, Fırsatlar ve Uyum Rehberi",
+      "summary": "AB'nin SKDM uygulaması çerçevesinde karbon yoğun sektörlerin (çelik, alüminyum, çimento vb.) karbon emisyonlarını ürün bazında raporlaması ve karbon fiyatlandırması zorunlu hale gelmiştir.",
+      "source": "ATP",
+      "sourceUrl": "https://www.atptech.com/turkiye-iklim-kanunu-yururluge-girdi-sirketler-icin-zorunluluklar-firsatlar-ve-uyum-rehberi",
+      "tags": [
+        "iklim kanunu",
+        "SKDM",
+        "karbon",
+        "emisyon"
+      ],
+      "importance": "high"
+    },
     {
       "id": "2026-11-30-001",
       "date": "2026-11-30",
@@ -2848,122 +2966,6 @@
         "2026"
       ],
       "importance": "high"
-    },
-    {
-      "id": "2026-11-12-004",
-      "date": "2026-11-12",
-      "category": "Raporlama",
-      "categoryIcon": "📊",
-      "title": "Sürdürülebilir Kalkınma Raporu 2026 Yayımlandı",
-      "summary": "2026 Sürdürülebilir Kalkınma Raporu'na göre Türkiye'de yoksullukla mücadele, sanayi, inovasyon, altyapı ile sağlık ve eğitim göstergelerinde ilerleme kaydedilmiştir.",
-      "source": "İSO Yeşil Blog",
-      "sourceUrl": "https://www.isoyesilblog.com/surdurulebilir-kalkinmanin-hayata-gecirilmesi-2030-ve-otesi-baslikli-surdurulebilir-kalkinma-raporu-2026-yayimlandi",
-      "tags": [
-        "kalkınma raporu",
-        "SDG",
-        "ilerleme",
-        "2026"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-11-12-005",
-      "date": "2026-11-12",
-      "category": "Sirket Haberleri",
-      "categoryIcon": "🏢",
-      "title": "2026'da Sürdürülebilirlikte Öne Çıkanlar & Geride Kalanlar",
-      "summary": "UN Global Compact Türkiye platformu, Türkiye'nin en kapsayıcı sürdürülebilirlik platformu olarak şirketlerin 2026 yılında öne çıkan ve geride kalan alanlarını analiz etmektedir.",
-      "source": "LinkedIn",
-      "sourceUrl": "https://www.linkedin.com/pulse/2026da-s%C3%BCrd%C3%BCr%C3%BClebilirlikte-%C3%B6ne-%C3%A7%C4%B1kanlar-g5fkf",
-      "tags": [
-        "UN Global Compact",
-        "performans analizi",
-        "2026"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-11-12-006",
-      "date": "2026-11-12",
-      "category": "Raporlama",
-      "categoryIcon": "📊",
-      "title": "ESG Raporlama Yeni Standartlar 2026",
-      "summary": "Türkiye iklim kriziyle mücadelede öncü pozisyondadır. Bakan Kurum, New York'ta sıfır atık ve gıda israfı konularında önemli açıklamalar yapmış, 205 bin noktaya ulaşılmıştır.",
-      "source": "Instagram",
-      "sourceUrl": "https://www.instagram.com/popular/esg-raporlama-yeni-standartlar-2026",
-      "tags": [
-        "ESG",
-        "atık",
-        "gıda israfı",
-        "yeni standartlar"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-11-12-007",
-      "date": "2026-11-12",
-      "category": "Karbon & İklim",
-      "categoryIcon": "🌍",
-      "title": "Türkiye İklim Kanunu Yürürlüğe Girdi: Şirketler İçin Zorunluluklar",
-      "summary": "Türkiye İklim Kanunu yürürlüğe girmesi ile AB'nin SKDM uygulaması, karbon yoğun sektörleri (çelik, alüminyum, çimento vb.) karbon emisyonlarını ürün bazında raporlamaya zorunlu kılmaktadır.",
-      "source": "ATP",
-      "sourceUrl": "https://www.atptech.com/turkiye-iklim-kanunu-yururluge-girdi-sirketler-icin-zorunluluklar-firsatlar-ve-uyum-rehberi",
-      "tags": [
-        "iklim kanunu",
-        "SKDM",
-        "karbon yoğun sektörler",
-        "ürün bazında raporlama"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-12-008",
-      "date": "2026-11-12",
-      "category": "Karbon & İklim",
-      "categoryIcon": "🌍",
-      "title": "Türkiye İklim Kanunu - Emisyon Ticaret Sistemi Etkileri",
-      "summary": "İklim Kanunu ile şirketler en çok ikincil mevzuat olan Emisyon Ticaret Sistemi mevzuatından etkilenecektir. Yoğun sera gazı salımı olan petrol ürünleri başta olmak üzere sektörler hazırlanmaktadır.",
-      "source": "CASEM ESG",
-      "sourceUrl": "https://www.casem.com.tr/turkiye-iklim-kanunu",
-      "tags": [
-        "iklim kanunu",
-        "ETS",
-        "sera gazı salımı"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-12-009",
-      "date": "2026-11-12",
-      "category": "Raporlama",
-      "categoryIcon": "📊",
-      "title": "İklim Değişikliğinin Sürdürülebilir Kalkınmaya Etkisi Özel Raporu",
-      "summary": "Türkiye Sürdürülebilirlik Raporlama Standardının oluşturulması, zorunlu raporlama yükümlülüğü ve Bilim Temelli Hedefler Girişiminin (Science Based Targets) uygulanması konularında detaylı analiz sunulmaktadır.",
-      "source": "Strateji ve Bütçe Başkanlığı",
-      "sourceUrl": "https://www.sbb.gov.tr/wp-content/uploads/2025/08/Iklim-Degisikliginin-Surdurulebilir-Kalkinmaya-Etkisi-Ozel-Ihtisas-Komisyonu-Raporu_01082025.pdf",
-      "tags": [
-        "TSRS",
-        "zorunlu raporlama",
-        "SBT",
-        "iklim etkisi"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-12-010",
-      "date": "2026-11-12",
-      "category": "Finans & Taksonomi",
-      "categoryIcon": "💰",
-      "title": "Entegre Raporlama Derneği Türkiye - Sürdürülebilir Yatırımlar",
-      "summary": "Türkiye, sürdürülebilir fonlar, ESG kriterleri ve çok taraflı bankalar açısından yatırım yapılabilir bir ülke konumundadır. Ulusal ve uluslararası düzenleme uyumluluğu artmaktadır.",
-      "source": "Entegre Raporlama Derneği Türkiye",
-      "sourceUrl": "https://www.entegreraporlamatr.org/tr/guncel/2025/21032025.aspx",
-      "tags": [
-        "ESG yatırımı",
-        "sürdürülebilir fonlar",
-        "entegre raporlama"
-      ],
-      "importance": "medium"
     }
   ]
 }
