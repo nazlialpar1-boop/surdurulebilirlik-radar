@@ -1,6 +1,141 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-13",
   "updates": [
+    {
+      "id": "2026-12-13-001",
+      "date": "2026-12-13",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "2025'e Son Bir Bakış: Sürdürülebilirlikte Regülasyon Fırtınası ve 2026'ya Hazırlık Rehberi",
+      "summary": "2025 yılında sürdürülebilirlik sektöründe yaşanan regülasyon değişiklikleri analiz edilerek 2026 yılına hazırlık için kapsamlı bir rehber sunulmaktadır. Türkiye'de yeni iklim ve sürdürülebilirlik mevzuatının getireceği yükümlülükler detaylandırılmaktadır.",
+      "source": "LinkedIn",
+      "sourceUrl": "https://www.linkedin.com/pulse/2025e-son-bir-bakış-sürdürülebilirlikte-regülasyon-fırtınası-ve-nftef",
+      "tags": [
+        "2026 hazırlık",
+        "regülasyon",
+        "sürdürülebilirlik"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-13-002",
+      "date": "2026-12-13",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Türkiye İklim Regülasyon Takvimi 2026-2027",
+      "summary": "KGK'nın Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) ve BDDK'nın bankalara yönelik iklim riski rehberi ile Yeşil Varlık Oranı uygulamaları kapsamlı şekilde ele alınmaktadır. 2026-2027 döneminde Türkiye'de uygulanacak iklim regülasyonlarına ilişkin takvim sunulmaktadır.",
+      "source": "Alkazar",
+      "sourceUrl": "https://alkazar.com.tr/iklim-regulasyon-takvimi",
+      "tags": [
+        "TSRS",
+        "iklim riski",
+        "BDDK",
+        "takvim"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-13-003",
+      "date": "2026-12-13",
+      "category": "Karbon & Iklim",
+      "categoryIcon": "🌱",
+      "title": "2026'da Türkiye'de Gaz Emisyonu ve Atık Su Regülasyonları",
+      "summary": "2026 yılından itibaren Türkiye'de uygulanacak gaz emisyonu ve atık su regülasyonlarına ilişkin mevzuat zorunlulukları ve tesisler için riskler detaylı olarak analiz edilmektedir. İşletmelerin karşılaşacağı yasal yükümlülükler ve uyum maliyetleri ele alınmaktadır.",
+      "source": "OCS Ozon",
+      "sourceUrl": "https://www.ocsozon.com/blog/2026-da-tuerkiye-de-gaz-emisyonu-ve-atik-su-reguelasyonlari-mevzuat-zorunluluklar-ve-tesisler-icin-riskler",
+      "tags": [
+        "emisyon",
+        "atık su",
+        "mevzuat",
+        "2026"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-13-004",
+      "date": "2026-12-13",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Üniversitelerde Sürdürülebilirlik Metrikleri, Regülasyonları ve Etkisi",
+      "summary": "1 Ocak 2026 tarihinde başlayan SKDM mali yükümlülükleri çerçevesinde üniversitelerde uygulanacak sürdürülebilirlik metrikleri ve regülasyonları analiz edilmektedir. Sanayi sektörünün korunmasına yönelik önlemler ele alınmaktadır.",
+      "source": "Koc University",
+      "sourceUrl": "https://cdn.ku.edu.tr/cdn/files/KU/GENSEK/Kalite+%26+%C3%87evre+Sosyal+Y%C3%B6neti%C5%9Fim/universitelerde-surdurulebilirlik-metrikleri-regulasyonlari-ve-etkisi.pdf",
+      "tags": [
+        "SKDM",
+        "üniversiteler",
+        "metrikler",
+        "2026"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-13-005",
+      "date": "2026-12-13",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Türkiye'de Sürdürülebilirlik Raporlaması ve 2026 Hedefleri: Firmalar Nasıl Hazırlanmalı?",
+      "summary": "İklim krizi ve sürdürülebilir kalkınma küresel iş dünyasının en önemli gündem maddeleri arasında yer alırken, Türkiye'de bu alanda atılan adımlar ve firmalar için hazırlık gereklilikleri detaylı olarak incelenmektedir. 2026 raporlama dönemine yönelik firmalar için uyum stratejileri sunulmaktadır.",
+      "source": "Sanayi Gazetesi",
+      "sourceUrl": "https://sanayigazetesi.com.tr/turkiyede-surdurulebilirlik-raporlamasi-ve-2026-hedefleri-firmalar-nasil-hazirlanmali",
+      "tags": [
+        "raporlama",
+        "2026 hedefleri",
+        "firmalar",
+        "uyum"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-13-006",
+      "date": "2026-12-13",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "Türkiye'nin Yeni İklim Yasası – CBAM ve İş Dünyası için Ne Anlama Geliyor?",
+      "summary": "AB'nin Karbon Sınır Ayarlama Mekanizması (CBAM), 2026 yılında ücret almaya başlayacak. CBAM'ın Türkiye'ye ihracat yapan işletmeler için anlamı ve getireceği sonuçlar analiz edilmektedir.",
+      "source": "Green Reporting",
+      "sourceUrl": "https://greenreporting.eu/tr/Yeni-Türkiye-iklim-yasası-CBAM-ve-iş-dünyası-için-ne-anlama-geliyor",
+      "tags": [
+        "CBAM",
+        "karbon sınır mekanizması",
+        "ihracat",
+        "2026"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-13-007",
+      "date": "2026-12-13",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Sürdürülebilirlik Raporlama Türkiye 2026: TSRS Rehberi",
+      "summary": "CDP iklim şeffaflığı platformu ve 540'tan fazla finansal kurum tarafından talep edilen raporlama standartları detaylı olarak ele alınmaktadır. Türkiye'de 2026 raporlama dönemine yönelik TSRS standartları rehberi sunulmaktadır.",
+      "source": "Europe Carbon",
+      "sourceUrl": "https://www.europecarbon.com/surdurulebilirlik-raporlama-turkiye-2026",
+      "tags": [
+        "TSRS",
+        "CDP",
+        "raporlama",
+        "standartlar"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-13-008",
+      "date": "2026-12-13",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "KGK, 2026 Raporlama Dönemine İlişkin Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) Geçiş Muafiyetlerini Belirledi",
+      "summary": "KGK tarafından 2026 raporlama dönemine ilişkin TSRS muafiyetleri belirlenmiştir. İşletmelerin iklimle ilgili olmayan risk ve fırsatların açıklanmasına yönelik muafiyet kapsamı detaylı olarak açıklanmaktadır.",
+      "source": "Prozon",
+      "sourceUrl": "https://prozon.net/sirkuler/kgk-2026-raporlama-donemine-iliskin-turkiye-surdurulebilirlik-raporlama-standartlari-tsrs-gecis-muafiyetlerinin-kapsamini-belirledi",
+      "tags": [
+        "KGK",
+        "TSRS",
+        "muafiyet",
+        "2026"
+      ],
+      "importance": "high"
+    },
     {
       "id": "2026-12-12-001",
       "date": "2026-12-12",
@@ -2801,138 +2936,6 @@
         "raporlama muafiyeti",
         "finansal raporlama",
         "kurul kararı"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-11-22-001",
-      "date": "2026-11-22",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "2025'e Son Bir Bakış: Sürdürülebilirlikte Regülasyon Fırtınası ve 2026'ya Hazırlık Rehberi",
-      "summary": "Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) büyük ölçekli firmalar için resmi olarak devreye girmiştir. 2026 yılında şirketlerin TSRS uyumluluğu için hazırlık yapması gerekmektedir.",
-      "source": "LinkedIn",
-      "sourceUrl": "https://www.linkedin.com/pulse/2025e-son-bir-bakış-sürdürülebilirlikte-regülasyon-fırtınası-ve-nftef",
-      "tags": [
-        "TSRS",
-        "raporlama",
-        "regülasyon"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-22-002",
-      "date": "2026-11-22",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "Türkiye Sürdürülebilirlik Raporlama Standartları Yürürlüğe Girdi",
-      "summary": "Türkiye'nin karbon piyasasının hukuki altyapısını oluşturan Türkiye Emisyon Ticaret Sistemi (TR ETS) Yönetmeliği 27 Ağustos 2026 tarihinde yayımlanmıştır. Bu sistem şirketlerin emisyon raporlamasını zorunlu kılmaktadır.",
-      "source": "ÇEVKO",
-      "sourceUrl": "https://www.cevko.org.tr/haber/turkiye-surdurulebilirlik-raporlama-standartlari-yururluge-girdi",
-      "tags": [
-        "TSRS",
-        "TR ETS",
-        "emisyon",
-        "raporlama"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-22-003",
-      "date": "2026-11-22",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "2026 Yılı Sürdürülebilirlik Raporlamasında Uygulanacak Standartlar",
-      "summary": "2026 yılında TSRS 1'in TSRS 2 ile sınırlı uygulanması mümkündür. İklim dışındaki sürdürülebilirlik risk ve fırsatlarına ilişkin karşılaştırmalı bilgiler raporda yer almalıdır.",
-      "source": "LinkedIn",
-      "sourceUrl": "https://tr.linkedin.com/posts/semihcaliskancasem_2026-y%C4%B1l%C4%B1-s%C3%BCrd%C3%BCr%C3%BClebilirlik-raporlamas%C4%B1nda-activity-7519442820093341696-tB-i",
-      "tags": [
-        "TSRS",
-        "raporlama",
-        "standartlar"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-22-004",
-      "date": "2026-11-22",
-      "category": "Enerji",
-      "categoryIcon": "⚡",
-      "title": "Sürdürülebilirlik - Yeşil Büyüme",
-      "summary": "Türkiye'de ESP, enerji, ulaştırma ve endüstri gibi kritik sektörlerde çevresel etki değerlendirmesi uygulanmaktadır. Bu sektörlerde projelerin çevresel etkilerinin minimize edilmesi hedeflenmektedir.",
-      "source": "Yeşil Büyüme",
-      "sourceUrl": "https://yesilbuyume.org/category/surdurulebilirlik",
-      "tags": [
-        "enerji",
-        "çevre",
-        "sektörler"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-11-22-005",
-      "date": "2026-11-22",
-      "category": "Karbon & İklim",
-      "categoryIcon": "🌍",
-      "title": "Türkiye, 2053 Net Sıfır Emisyon Hedefine Ulaşabilecek Mi?",
-      "summary": "Türkiye'nin sanayi sektöründeki hedefleri enerji verimliliğinin artırılması ve karbon ayak izinin azaltılması üzerine yoğunlaşmaktadır. 2053 net sıfır emisyon hedefine ulaşabilmek için kritik adımlar atılması gerekmektedir.",
-      "source": "LinkedIn",
-      "sourceUrl": "https://tr.linkedin.com/pulse/t%C3%BCrkiye-2053-net-s%C4%B1f%C4%B1r-emisyon-hedefine-ula%C5%9Fabilecek-mi-bluearf-zipjf",
-      "tags": [
-        "net sıfır",
-        "emisyon",
-        "karbon",
-        "enerji verimliliği"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-22-006",
-      "date": "2026-11-22",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "TSRS Nedir? Türkiye'de Sürdürülebilirlik Raporlaması 2026 Rehberi",
-      "summary": "Türkiye'de sürdürülebilirlik raporlaması artık yalnızca gönüllü ESG broşürü değil; belirli ölçekteki şirketler için yasal açıklama yükümlülüğüdür. TSRS standartlarına uyum zorunlu hale gelmiştir.",
-      "source": "ENOPTIMAL",
-      "sourceUrl": "https://enoptimal.com/tr/blog/tsrs-surdurulebilirlik-raporlamasi-rehberi",
-      "tags": [
-        "TSRS",
-        "ESG",
-        "raporlama",
-        "yasal"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-22-007",
-      "date": "2026-11-22",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "İklim Kanunu 7552: Şirketler İçin Rehber 2026",
-      "summary": "Breathe ESG, Kapsam 1, 2 ve 3 emisyonlarını kaynak belgeye kadar izlenebilir şekilde hesaplamaktadır. TR ETS raporu, TSRS açıklamaları ve SKDM verileri entegre edilerek sunulmaktadır.",
-      "source": "Breathe ESG",
-      "sourceUrl": "https://www.breatheesg.com/resources/iklim-kanunu",
-      "tags": [
-        "emisyon",
-        "raporlama",
-        "TR ETS",
-        "TSRS"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-22-008",
-      "date": "2026-11-22",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "ESG Nedir? 2026 ÇSY ve Raporlama Rehberi",
-      "summary": "Emisyon hesaplamada kullanılan standartlar sera gazı hesabının sınırını, yöntemini ve veri kalitesini belirlemektedir. Şirketlerin standardize emisyon hesaplama metodolojileri uygulaması gerekmektedir.",
-      "source": "GreenCarbonAI",
-      "sourceUrl": "https://www.greencarbonai.com/blog/esg-nedir",
-      "tags": [
-        "ESG",
-        "emisyon",
-        "standartlar"
       ],
       "importance": "medium"
     }
