@@ -1,6 +1,167 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "updates": [
+    {
+      "id": "2026-12-20-001",
+      "date": "2026-12-20",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "2025'e Son Bir Bakış: Sürdürülebilirlikte Regülasyon Fırtınası ve 2026'ya Hazırlık Rehberi",
+      "summary": "2025 yılında sürdürülebilirlik sektöründe yaşanan regülasyon değişimleri analiz edilerek 2026 yılına hazırlık için rehber sunulmaktadır. Şirketlerin yeni düzenlemelere uyum sağlaması için stratejik planlamalar gerekmektedir.",
+      "source": "LinkedIn",
+      "sourceUrl": "https://www.linkedin.com/pulse/2025e-son-bir-bakış-sürdürülebilirlikte-regülasyon-fırtınası-ve-nftef",
+      "tags": [
+        "regülasyon",
+        "2026 hazırlığı",
+        "uyum"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-20-002",
+      "date": "2026-12-20",
+      "category": "Tedarik Zinciri",
+      "categoryIcon": "🔗",
+      "title": "Tekstil ve Endüstride Sürdürülebilir Kimya | 2026 Perspektifi",
+      "summary": "Tekstil ve endüstri sektöründe kimya ürünlerinin sürdürülebilirliği konusu 2026 perspektifiyle incelenmektedir. Artan sürdürülebilirlik baskısı altında kimya sektörünün ürün performansı ve çevresel etkilerin dengelenmesi gerekmektedir.",
+      "source": "CHT Türkiye",
+      "sourceUrl": "https://chtturkiye.com/tekstil-ve-endustride-surdurulebilir-kimya-2026",
+      "tags": [
+        "tekstil",
+        "kimya",
+        "endüstri",
+        "sürdürülebilirlik"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-20-003",
+      "date": "2026-12-20",
+      "category": "Finans & Taksonomi",
+      "categoryIcon": "💰",
+      "title": "Türkiye Yeşil Taksonomi Yönetmeliği Taslağı Kamuoyuna Sunuldu",
+      "summary": "Türkiye'nin yeşil taksonomi yönetmeliği taslağı kamuoyuna sunularak işletmelerin sürdürülebilirlik performansını şeffaf bir şekilde raporlamalarını sağlayacaktır. Bu düzenleme finansal piyasalarda yeşil yatırımların artmasını teşvik edecektir.",
+      "source": "Patika Hukuk",
+      "sourceUrl": "https://www.patikahukuk.com/post/turkiye-yesil-taksonomi-yonetmeligi",
+      "tags": [
+        "taksonomi",
+        "yeşil finans",
+        "raporlama"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-20-004",
+      "date": "2026-12-20",
+      "category": "Karbon & Iklim",
+      "categoryIcon": "🌍",
+      "title": "İklim Politikaları ve Türkiye Yeşil Taksonomisi Yürürlüğe Girdi",
+      "summary": "Türkiye'nin yeşil taksonomisi 16 sektörü kapsamında yürürlüğe girmiş olup, küresel iklim politikaları çerçevesinde önemli bir adım atılmıştır. Bu gelişme ülkenin iklim hedefleriyle uyumlu politikaların uygulanmasını güçlendirmektedir.",
+      "source": "Çevre TV",
+      "sourceUrl": "https://www.facebook.com/cevretvcomtr/posts/k%C3%BCreselg%C3%BCndem-iklim-politikalar%C4%B1-t%C3%BCrkiye-ye%C5%9Fil-taksonomisi-y%C3%BCr%C3%BCrl%C3%BC%C4%9Fe-girdi-16-se/1659450459525148",
+      "tags": [
+        "iklim",
+        "taksonomi",
+        "politika"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-20-005",
+      "date": "2026-12-20",
+      "category": "Karbon & Iklim",
+      "categoryIcon": "🌍",
+      "title": "Türkiye İklim Regülasyon Takvimi 2026-2027",
+      "summary": "Türkiye'nin iklim regülasyon takvimi 2026-2027 dönemine ilişkin güncelleme yapılmıştır. Tüm düzenlemeler resmî kaynaklara bağlanarak şeffaflık sağlanmakta ve işletmelerin planlama yapmasını kolaylaştırmaktadır.",
+      "source": "Alkazar",
+      "sourceUrl": "https://alkazar.com.tr/iklim-regulasyon-takvimi",
+      "tags": [
+        "iklim",
+        "regülasyon",
+        "takvim"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-20-006",
+      "date": "2026-12-20",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Türkiye'de Sürdürülebilirlik Raporlaması ve 2026 Hedefleri",
+      "summary": "Türkiye'de firmalar için sürdürülebilirlik raporlaması ve 2026 hedefleri konusu ele alınmaktadır. İklim krizi ve sürdürülebilir kalkınmanın küresel gündem maddesi olduğu dönemde Türkiye'deki şirketlerin nasıl hazırlanması gerektiği analiz edilmektedir.",
+      "source": "Sanayi Gazetesi",
+      "sourceUrl": "https://sanayigazetesi.com.tr/turkiyede-surdurulebilirlik-raporlamasi-ve-2026-hedefleri-firmalar-nasil-hazirlanmali",
+      "tags": [
+        "raporlama",
+        "2026 hedefleri",
+        "firmalar"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-20-007",
+      "date": "2026-12-20",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "Türkiye'nin Yeni İklim Yasası – CBAM ve İş Dünyası",
+      "summary": "AB'nin Karbon Sınır Ayarlama Mekanizması (CBAM) 2026 yılında ücret almaya başlayacaktır. Türkiye'ye ihracat yapan işletmeler için bu mekanizmanın yarattığı yeni maliyetler ve uyum gereklilikleri önemli bir düşünce konusudur.",
+      "source": "Green Reporting",
+      "sourceUrl": "https://greenreporting.eu/tr/Yeni-Türkiye-iklim-yasası-CBAM-ve-iş-dünyası-için-ne-anlama-geliyor",
+      "tags": [
+        "CBAM",
+        "karbon",
+        "AB regulasyonu"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-20-008",
+      "date": "2026-12-20",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "KGK'dan Şirketlere Raporlama Takviminde Kolaylıklar",
+      "summary": "Kamu Gözetim Kurumu (KGK) TSRS 1'in E4 paragrafındaki geçiş muafiyetini 2026 yılı raporlama dönemi için tüm işletmelere uygulanabilir hale getirerek raporlama yükümlülüklerinde önemli kolaylıklar sağlamıştır.",
+      "source": "Financial Axis",
+      "sourceUrl": "https://www.facebook.com/financialaxis/posts/kgkdan-%C5%9Firketlere-raporlama-takviminde-ve-a%C3%A7%C4%B1klama-y%C3%BCk%C3%BCml%C3%BCl%C3%BCklerinde-%C3%B6nemli-kola/1780349714093153",
+      "tags": [
+        "KGK",
+        "TSRS",
+        "raporlama muafiyeti"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-20-009",
+      "date": "2026-12-20",
+      "category": "Sirket Haberleri",
+      "categoryIcon": "🏢",
+      "title": "ESG Bulletin - 2026 Third Quarter",
+      "summary": "Türkiye'deki önemli gelişmeler ve düzenlemeler hakkında ESG bülteninde Üçüncü Çeyrek 2026 raporu yayınlanmıştır. Finansman mekanizmalarına uyumlu bu raporlama, işletmelerin ESG stratejilerini güncellemelerine yardımcı olmaktadır.",
+      "source": "Erdem&Erdem",
+      "sourceUrl": "https://www.erdem-erdem.av.tr/en/insights/esg-bulletin-2026-third-quarter",
+      "tags": [
+        "ESG",
+        "bülten",
+        "2026"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-20-010",
+      "date": "2026-12-20",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "KGK, 2026 Raporlama Dönemine İlişkin TSRS Geçiş Muafiyetlerini Belirledi",
+      "summary": "KGK tarafından 2026 raporlama dönemi için Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) kapsamında geçiş muafiyetlerinin kapsamı belirlenmiştir. İklimle ilgili olmayan risk ve fırsatların açıklanmasında önemli kolaylıklar sağlanmaktadır.",
+      "source": "Prozon",
+      "sourceUrl": "https://prozon.net/sirkuler/kgk-2026-raporlama-donemine-iliskin-turkiye-surdurulebilirlik-raporlama-standartlari-tsrs-gecis-muafiyetlerinin-kapsamini-belirledi",
+      "tags": [
+        "TSRS",
+        "muafiyet",
+        "2026"
+      ],
+      "importance": "high"
+    },
     {
       "id": "2026-12-19-001",
       "date": "2026-12-19",
@@ -2777,167 +2938,6 @@
         "iklim nötr",
         "CBEM",
         "AB stratejisi"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-28-004",
-      "date": "2026-11-28",
-      "category": "Finans & Taksonomi",
-      "categoryIcon": "💚",
-      "title": "Türkiye Yeşil Taksonomisi Yönetmeliği Yayımlandı",
-      "summary": "24 Eylül 2026'de yayımlanan Türkiye Yeşil Taksonomisi Yönetmeliği, 2021 yılında yayımlanan Yeşil Mutabakat Eylem Planı kapsamında hazırlanmış olup hangi yatırımların çevre dostu olarak kabul edileceğini tanımlamaktadır.",
-      "source": "İklim.gov.tr",
-      "sourceUrl": "https://iklim.gov.tr/turkiye-yesil-taksonomisi-yonetmeligi-yayimlandi-haber-6008",
-      "tags": [
-        "yeşil taksonomi",
-        "sürdürülebilir yatırım",
-        "yeşil mutabakat"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-28-005",
-      "date": "2026-11-28",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "📋",
-      "title": "Uyumun Yeni Rotası: 2025'ten 2026'ya Sürdürülebilirlik Regülasyonları",
-      "summary": "2026-2027 döneminde kritik sürdürülebilirlik düzenlemeleri ve uluslararası regülasyonlara uyum adımları detaylı olarak ele alınmaktadır. Vestel ve diğer şirketler için önemli uyum noktaları vurgulanmaktadır.",
-      "source": "Zorlu Akıllı Hayat",
-      "sourceUrl": "https://www.zorlu.com.tr/akillihayat2030/blog/surdurulebilirlik/yazilar/uyumun-yeni-rotasi-2025ten-2026ya-surdurulebilirlik-regulasyonlarinda-kritik-duraklar-ve-2027-projeksiyonu",
-      "tags": [
-        "regülasyon uyumu",
-        "uluslararası standartlar"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-28-006",
-      "date": "2026-11-28",
-      "category": "Karbon & İklim",
-      "categoryIcon": "🌍",
-      "title": "Türkiye'de İklim Değişikliği Algısı Raporu 2026",
-      "summary": "Türkiye toplumunun iklim değişikliğine ilişkin algısı, endişe düzeyleri, enerji kaynaklarına yönelik tutumları ve 2025 Temmuz ayındaki gelişmeler hakkında kapsamlı araştırma yapılmıştır.",
-      "source": "İklim Haber Instagram",
-      "sourceUrl": "https://www.instagram.com/p/DUaGDgFDSeM",
-      "tags": [
-        "iklim algısı",
-        "halk tutumları",
-        "enerji kaynakları"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-11-28-007",
-      "date": "2026-11-28",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "📋",
-      "title": "Türkiye İklim Kanunu Yürürlüğe Girdi: Şirketler İçin Zorunluluklar ve Fırsatlar",
-      "summary": "AB Sınırda Karbon Düzenleme Mekanizması (SKDM) uygulaması, karbon yoğun sektörleri etkilemektedir. Türkiye'nin uyum stratejisi çelik ve diğer ağır endüstrileri kapsamaktadır.",
-      "source": "ATP Tech",
-      "sourceUrl": "https://www.atptech.com/turkiye-iklim-kanunu-yururluge-girdi-sirketler-icin-zorunluluklar-firsatlar-ve-uyum-rehberi",
-      "tags": [
-        "iklim kanunu",
-        "SKDM",
-        "uyum stratejisi",
-        "karbon yoğun sektörler"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-28-008",
-      "date": "2026-11-28",
-      "category": "Karbon & İklim",
-      "categoryIcon": "🌍",
-      "title": "Türkiye İklim Kanunu ve Emisyon Ticaret Sistemi",
-      "summary": "İklim Kanunu ile şirketler Emisyon Ticaret Sistemi mevzuatından etkilenecektir. Yoğun sera gazı salımı olan petrol ürünleri ve endüstriyel sektörler başlıca hedef alınmaktadır.",
-      "source": "CASEM ESG",
-      "sourceUrl": "https://www.casem.com.tr/turkiye-iklim-kanunu",
-      "tags": [
-        "iklim kanunu",
-        "emisyon ticareti",
-        "sera gazı"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-28-009",
-      "date": "2026-11-28",
-      "category": "Raporlama",
-      "categoryIcon": "📊",
-      "title": "İklim Değişikliğinin Sürdürülebilir Kalkınmaya Etkisi Raporu",
-      "summary": "Türkiye Sürdürülebilirlik Raporlama Standardının oluşturulması, zorunlu raporlama yükümlülüğü ve Bilim Temelli Hedefler Girişimi kapsamında detaylı analiz yapılmıştır.",
-      "source": "Strateji ve Bütçe Başkanlığı",
-      "sourceUrl": "https://www.sbb.gov.tr/wp-content/uploads/2025/08/Iklim-Degisikliginin-Surdurulebilir-Kalkinmaya-Etkisi-Ozel-Ihtisas-Komisyonu-Raporu_01082025.pdf",
-      "tags": [
-        "TSRS",
-        "zorunlu raporlama",
-        "bilim temelli hedefler"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-28-010",
-      "date": "2026-11-28",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "📋",
-      "title": "Türkiye Büyük Millet Meclisi: Karbon Salınımı ve İhracat Düzenlemeleri",
-      "summary": "2026'da Avrupa Birliği ülkelerinde yürürlüğe giren karbon düzenlemeleri Türk ihracatçıları açısından önemli sonuçlar doğurmaktadır.",
-      "source": "TBMM",
-      "sourceUrl": "https://tbmm.gov.tr/Haber/Detay?Id=16bd77ef-58ea-480f-8a6f-019541de7fa5",
-      "tags": [
-        "karbon düzenleme",
-        "ihracat",
-        "AB mevzuatı"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-27-001",
-      "date": "2026-11-27",
-      "category": "Finans & Taksonomi",
-      "categoryIcon": "💰",
-      "title": "Türkiye Yeşil Taksonomisi Yönetmeliği Yayımlandı",
-      "summary": "24 Eylül 2026'de Çevre, Urbanizasyon ve İklim Değişikliği Bakanlığı tarafından Türkiye Yeşil Taksonomisi Yönetmeliği yayımlanmıştır. Bu yönetmelik, 2021 yılındaki Yeşil Mutabakat Eylem Planı kapsamında hazırlanmış olup, hangi yatırımların çevresel açıdan sürdürülebilir olduğunu tanımlamaktadır.",
-      "source": "İklim.gov.tr",
-      "sourceUrl": "https://iklim.gov.tr/turkiye-yesil-taksonomisi-yonetmeligi-yayimlandi-haber-6008",
-      "tags": [
-        "yeşil taksonomi",
-        "yatırım",
-        "finansal",
-        "çevre"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-27-002",
-      "date": "2026-11-27",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "🇪🇺",
-      "title": "Turkey Green Taxonomy Regulation 2026: Sustainable Finance And Investment",
-      "summary": "Türkiye Yeşil Taksonomisi Yönetmeliği'nin tam metni Resmi Gazete aracılığıyla yayımlanmıştır. Bu düzenleme, AB'nin yeşil taksonomi çerçevesiyle uyumlu olup, sürdürülebilir finansman ve yatırım stratejilerinin belirlenmesinde rehberlik sağlamaktadır.",
-      "source": "Legal 500",
-      "sourceUrl": "https://www.legal500.com/intelligence/turkey/environment/turkey-green-taxonomy-regulation-2026-sustainable-finance-and-investment",
-      "tags": [
-        "yeşil taksonomi",
-        "AB uyumu",
-        "finansal düzenleme"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-11-27-003",
-      "date": "2026-11-27",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "🇪🇺",
-      "title": "Türkiye Yeşil Anlaşma Eylem Planı 2026-2030 Güncellendi",
-      "summary": "Cumhurbaşkanlığı Genelgesi No. 2026/12 ile 10 Kasım 2026'de Resmi Gazete'de yayımlanan güncellenmiş Türkiye Yeşil Anlaşma Eylem Planı, 2026-2030 döneminin sürdürülebilirlik hedeflerini belirlemektedir.",
-      "source": "Miran Legal",
-      "sourceUrl": "https://miranlegal.com.tr/en/briefing-notes/turkiye-green-deal-action-plan-2026-2030",
-      "tags": [
-        "yeşil anlaşma",
-        "eylem planı",
-        "2026-2030"
       ],
       "importance": "high"
     }
