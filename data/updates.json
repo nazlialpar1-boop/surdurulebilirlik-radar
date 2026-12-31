@@ -1,6 +1,157 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "updates": [
+    {
+      "id": "2026-12-31-001",
+      "date": "2026-12-31",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "2025'e Son Bir Bakış: Sürdürülebilirlikte Regülasyon Fırtınası ve 2026'ya Hazırlık Rehberi",
+      "summary": "2025 yılında sürdürülebilirlik sektöründe yaşanan regülasyon değişiklikleri ve 2026'ya hazırlık sürecinin analizi. Türkiye ve AB düzeyinde yeni mevzuatların iş dünyasına etkileri incelenmektedir.",
+      "source": "LinkedIn",
+      "sourceUrl": "https://www.linkedin.com/pulse/2025e-son-bir-bakış-sürdürülebilirlikte-regülasyon-fırtınası-ve-nftef",
+      "tags": [
+        "regülasyon",
+        "2026 hazırlık",
+        "AB"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-31-002",
+      "date": "2026-12-31",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Türkiye'nin 2026 yılı sürdürülebilirlik karnesi",
+      "summary": "Türkiye'de 2026 yılı sürdürülebilirlik performansının değerlendirilmesi ve bilançosu. AB karbon düzenlemesinin 10,83 milyar euroluk etkileri analiz edilmektedir.",
+      "source": "Dünya Gazetesi",
+      "sourceUrl": "https://www.dunya.com/surdurulebilir-dunya/turkiyenin-2026-yili-surdurulebilirlik-karnesi-haberi-852471",
+      "tags": [
+        "sürdürülebilirlik raporu",
+        "Türkiye",
+        "CBAM"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-31-003",
+      "date": "2026-12-31",
+      "category": "Karbon & Iklim",
+      "categoryIcon": "🌡️",
+      "title": "Türkiye'de Çevre Alanında 2026 Böyle Geçti",
+      "summary": "Türkiye'nin 2026 yılında iklim diplomasisi, atık yönetimi, su kaynakları korunması ve kutup araştırmaları alanlarında gerçekleştirdiği çalışmaların özeti.",
+      "source": "N Gazete",
+      "sourceUrl": "https://www.ngazete.com/turkiyede-cevre-alaninda-2026-boyle-gecti-294204h.htm",
+      "tags": [
+        "iklim diplomasisi",
+        "atık yönetimi",
+        "su",
+        "çevre"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-31-004",
+      "date": "2026-12-31",
+      "category": "Tedarik Zinciri",
+      "categoryIcon": "🔗",
+      "title": "Tekstil ve Endüstride Sürdürülebilir Kimya: 2026'ya Giderken Neredeyiz?",
+      "summary": "Tekstil ve kimya endüstrisinde artan sürdürülebilirlik baskısının etkileri ve 2026 perspektifinden sektörün durumu. Kimya endüstrisinin ürün performansı ve sürdürülebilirlik dengesindeki konumu incelenmektedir.",
+      "source": "CHT Türkiye",
+      "sourceUrl": "https://chtturkiye.com/tekstil-ve-endustride-surdurulebilir-kimya-2026",
+      "tags": [
+        "tekstil",
+        "kimya",
+        "sürdürülebilirlik",
+        "endüstri"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-31-005",
+      "date": "2026-12-31",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "2026 İlk Yarı Çevre, İklim ve Sürdürülebilirlik Mevzuatı Gündemi",
+      "summary": "Karbon fiyatlandırmasında yeni dönem ve 1 Ocak 2026 itibarıyla başlayan Sınırda Karbon Ayarlama Mekanizması (CBAM) ücretlendirme sistemi hakkında mevzuat güncellemeleri.",
+      "source": "Borç Gümrük",
+      "sourceUrl": "https://www.borgumruk.com.tr/sites/default/files/mevzuat-duyurulari/2026-09/sirkuler-2026-387-ek-1.pdf",
+      "tags": [
+        "CBAM",
+        "karbon fiyatlandırması",
+        "mevzuat",
+        "2026"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-31-006",
+      "date": "2026-12-31",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Türkiye'de sürdürülebilirlik raporlaması ve 2026 hedefleri: Firmalar nasıl hazırlanmalı?",
+      "summary": "İklim krizi ve sürdürülebilir kalkınmanın küresel iş dünyasında artan önemi ve Türkiye'de firmalar için raporlama gereklilikleri ile 2026 hedefleri hakkında rehberlik.",
+      "source": "Sanayi Gazetesi",
+      "sourceUrl": "https://sanayigazetesi.com.tr/turkiyede-surdurulebilirlik-raporlamasi-ve-2026-hedefleri-firmalar-nasil-hazirlanmali",
+      "tags": [
+        "raporlama",
+        "TSRS",
+        "firmalar",
+        "hedefler"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-31-007",
+      "date": "2026-12-31",
+      "category": "AB Regulasyonlari",
+      "categoryIcon": "📋",
+      "title": "Türkiye'nin yeni iklim yasası – CBAM ve iş dünyası için ne anlama geliyor?",
+      "summary": "AB'nin Karbon Sınır Ayarlama Mekanizması (CBAM) ile ilgili 2026 yılında başlayan ücretlendirme sisteminin Türkiye ve ithalatçı şirketler için etkileri.",
+      "source": "Green Reporting",
+      "sourceUrl": "https://greenreporting.eu/tr/Yeni-Türkiye-iklim-yasası-CBAM-ve-iş-dünyası-için-ne-anlama-geliyor",
+      "tags": [
+        "CBAM",
+        "karbon sınırı",
+        "iklim yasası",
+        "ithalat"
+      ],
+      "importance": "high"
+    },
+    {
+      "id": "2026-12-31-008",
+      "date": "2026-12-31",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "KGK'dan şirketlere raporlama takviminde ve açıklama yükümlülüklerinde önemli kolaylıklar",
+      "summary": "TSRS 1'in E4 paragrafındaki geçiş muafiyeti uygulaması ile 2026 yılı raporlama dönemi için tüm işletmelere sağlanan kolaylıklar ve raporlama yükümlülüklerindeki esneklikler.",
+      "source": "Finansal Eksen",
+      "sourceUrl": "https://www.facebook.com/financialaxis/posts/kgkdan-%C5%9Firketlere-raporlama-takviminde-ve-a%C3%A7%C4%B1klama-y%C3%BCk%C3%BCml%C3%BCl%C3%BCklerinde-%C3%B6nemli-kola/1780349714093153",
+      "tags": [
+        "KGK",
+        "TSRS",
+        "raporlama",
+        "kolaylık"
+      ],
+      "importance": "medium"
+    },
+    {
+      "id": "2026-12-31-009",
+      "date": "2026-12-31",
+      "category": "Raporlama",
+      "categoryIcon": "📊",
+      "title": "Sürdürülebilirlik Raporlama Türkiye 2026: TSRS Rehberi",
+      "summary": "Türkiye'de 1 Ocak 2024'ten sonra başlayan hesap dönemlerinden itibaren kapsam dahilindeki şirketler için geçerli olan Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) rehberi ve 2026 uygulamaları.",
+      "source": "Europe Carbon",
+      "sourceUrl": "https://www.europecarbon.com/surdurulebilirlik-raporlama-turkiye-2026",
+      "tags": [
+        "TSRS",
+        "raporlama standartları",
+        "şirketler",
+        "2026"
+      ],
+      "importance": "high"
+    },
     {
       "id": "2026-12-30-001",
       "date": "2026-12-30",
@@ -2762,153 +2913,6 @@
         "CBAM",
         "iklim yasası",
         "AB"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-12-11-007",
-      "date": "2026-12-11",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "TSRS Raporlaması 2026: Kapsamda Olanlar, Tarihler ve Yöntem",
-      "summary": "Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS), büyük şirketler için artık zorunlu hale gelmiştir. Kapsamda olan firmalar, uygulama tarihleri ve raporlama yöntemleri detaylı olarak açıklanmaktadır.",
-      "source": "ESG360",
-      "sourceUrl": "https://esg360.com.tr/tsrs-raporlamasi-2026-kimler-kapsamda",
-      "tags": [
-        "TSRS",
-        "raporlama",
-        "zorunluluk"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-12-11-008",
-      "date": "2026-12-11",
-      "category": "Finans & Taksonomi",
-      "categoryIcon": "💰",
-      "title": "CDP İklim Şeffaflığı Platformu ve Finansal Kuruluşlar",
-      "summary": "CDP iklim şeffaflığı platformu, 540'tan fazla finansal kurum tarafından desteklenmektedir. 110 trilyon dolardan fazla varlık yönetilen kurumlar CDP verilerini talep etmektedir.",
-      "source": "EUROPECARBON",
-      "sourceUrl": "https://www.europecarbon.com/surdurulebilirlik-raporlama-turkiye-2026",
-      "tags": [
-        "CDP",
-        "finans",
-        "şeffaflık"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-12-11-009",
-      "date": "2026-12-11",
-      "category": "Karbon & İklim",
-      "categoryIcon": "🌍",
-      "title": "Türkiye'de İklim Değişikliği Algısı Raporu 2026",
-      "summary": "Türkiye toplumunun iklim değişikliği konusundaki algısını ve tutumlarını ölçen 2026 raporu yayınlanmıştır.",
-      "source": "İklim Haber Instagram",
-      "sourceUrl": "https://www.instagram.com/p/DUaGDgFDSeM",
-      "tags": [
-        "algı",
-        "toplum",
-        "iklim değişikliği"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-12-10-001",
-      "date": "2026-12-10",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "🇪🇺",
-      "title": "2025'e Son Bir Bakış: Sürdürülebilirlikte Regülasyon Fırtınası ve 2026'ya Hazırlık Rehberi",
-      "summary": "2025 yılında sürdürülebilirlik sektöründe yaşanan regülasyon değişiklikleri analiz edilmektedir. 2026 yılına ilişkin hazırlık rehberi sunulmaktadır.",
-      "source": "LinkedIn",
-      "sourceUrl": "https://www.linkedin.com/pulse/2025e-son-bir-bakış-sürdürülebilirlikte-regülasyon-fırtınası-ve-nftef",
-      "tags": [
-        "regülasyon",
-        "2026",
-        "hazırlık"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-12-10-002",
-      "date": "2026-12-10",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "Türkiye İklim Regülasyon Takvimi 2026-2027",
-      "summary": "KGK'nın Türkiye Sürdürülebilirlik Raporlama Standartları (TSRS) ve BDDK'nın bankalara yönelik iklim riski rehberi kapsamında regülasyon takvimi sunulmaktadır. Yeşil Varlık Oranı düzenlemeleri yer almaktadır.",
-      "source": "Alkazar",
-      "sourceUrl": "https://alkazar.com.tr/iklim-regulasyon-takvimi",
-      "tags": [
-        "TSRS",
-        "iklim riski",
-        "BDDK",
-        "takvim"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-12-10-003",
-      "date": "2026-12-10",
-      "category": "AB Regulasyonları",
-      "categoryIcon": "🇪🇺",
-      "title": "2026 Çevre Mevzuatı: İşletmelerin Bilmesi Gereken Düzenlemeler",
-      "summary": "2026 yılında yürürlüğe girecek çevre mevzuatı ve işletmeleri ilgilendiren düzenlemeler detaylı olarak açıklanmaktadır. Mevzuatı takip etmek için gerekli bilgiler sunulmaktadır.",
-      "source": "Turkuaz Entegre",
-      "sourceUrl": "https://turkuazentegre.com/bilgi-kosesi/cevre-mevzuati-2026-duzenlemeler",
-      "tags": [
-        "çevre",
-        "mevzuat",
-        "2026"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-12-10-004",
-      "date": "2026-12-10",
-      "category": "Karbon & İklim",
-      "categoryIcon": "💨",
-      "title": "2026'da Türkiye'de Gaz Emisyonu ve Atık Su Regülasyonları",
-      "summary": "2026 yılında Türkiye'de gaz emisyonu ve atık su regülasyonlarına ilişkin mevzuat zorunlulukları ve tesisler için riskler analiz edilmektedir. Yeni düzenlemelerin uygulanması detaylandırılmaktadır.",
-      "source": "OCS Ozon",
-      "sourceUrl": "https://www.ocsozon.com/blog/2026-da-tuerkiye-de-gaz-emisyonu-ve-atik-su-reguelasyonlari-mevzuat-zorunluluklar-ve-tesisler-icin-riskler",
-      "tags": [
-        "emisyon",
-        "atık su",
-        "mevzuat",
-        "riskler"
-      ],
-      "importance": "high"
-    },
-    {
-      "id": "2026-12-10-005",
-      "date": "2026-12-10",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "Üniversitelerde Sürdürülebilirlik Metrikleri, Regulasyonları ve Etkisi",
-      "summary": "1 Ocak 2026 tarihinden itibaren başlayan SKDM çerçevesinde üniversitelerde sürdürülebilirlik metrikleri ve regülasyonların etkisi incelenmektedir. Sanayi sektörünün korunması konusunda bilgi verilmektedir.",
-      "source": "Koç Üniversitesi",
-      "sourceUrl": "https://cdn.ku.edu.tr/cdn/files/KU/GENSEK/Kalite+%26+%C3%87evre+Sosyal+Y%C3%B6neti%5Fim/universitelerde-surdurulebilirlik-metrikleri-regulasyonlari-ve-etkisi.pdf",
-      "tags": [
-        "SKDM",
-        "üniversite",
-        "metrikleri"
-      ],
-      "importance": "medium"
-    },
-    {
-      "id": "2026-12-10-006",
-      "date": "2026-12-10",
-      "category": "Raporlama",
-      "categoryIcon": "📋",
-      "title": "Türkiye'de Sürdürülebilirlik Raporlaması ve 2026 Hedefleri: Firmalar Nasıl Hazırlanmalı?",
-      "summary": "İklim krizi ve sürdürülebilir kalkınma konuları küresel iş dünyasının gündem maddesi haline gelirken, Türkiye'de firmalar 2026 raporlama hedefleri için hazırlanmaktadır. Firmalar için hazırlık stratejileri sunulmaktadır.",
-      "source": "Sanayi Gazetesi",
-      "sourceUrl": "https://sanayigazetesi.com.tr/turkiyede-surdurulebilirlik-raporlamasi-ve-2026-hedefleri-firmalar-nasil-hazirlanmali",
-      "tags": [
-        "raporlama",
-        "2026",
-        "hazırlık",
-        "firmalar"
       ],
       "importance": "high"
     }
